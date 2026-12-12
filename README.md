@@ -1,16 +1,30 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Husein-Msami/Husein-Msami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Husein Msami
 
-Here are some ideas to get you started:
+### Building useful digital experiences, one project at a time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Web dashboards · Business websites · Creative templates**
+
+</div>
+
+---
+
+## About
+
+I create web projects that bring ideas to life—from practical business tools to polished, industry-focused websites. I care about clear presentation, responsive experiences, and making each project feel right for the people it serves.
+
+## Selected work
+
+| Project | What it is |
+| --- | --- |
+| [RisitPro](https://github.com/Husein-Msami/RisitPro) | A responsive invoice dashboard for managing customers, products, receipts, and business reports. |
+| [Safari Zanzibar Wonders](https://github.com/Husein-Msami/Safari-Zanzibar-Wonders) | A travel experience showcasing adventures and coastal journeys across Tanzania. |
+| [Alvala Company Limited](https://github.com/Husein-Msami/Alvala-Company-Limited) | A company website for a Tanzanian mining and mineral-processing business. |
+| [Creative Agency](https://github.com/Husein-Msami/Creative-Agency) | A creative portfolio website template for agencies. |
+| [Janngle Movies](https://github.com/Husein-Msami/Janngle-Movies) | A movie website design template. |
+| [Kitonka Medical Hospital](https://github.com/Husein-Msami/Kitonka-Nedical-Hospital) | A medical website template for a hospital. |
+
+## Explore
+
+Take a look through my [repositories](https://github.com/Husein-Msami?tab=repositories) to see more of what I’m building.
